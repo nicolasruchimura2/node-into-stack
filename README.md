@@ -1,7 +1,6 @@
 # Node implement within a stack
 
-Using algorithm and data structure, stacks become a very unique principle and so it's fundamentals.
-The **Stack used, FIFO based, is created NULL. A Node, that stores data, is created and is added to the stack. 
+Using algorithm and data structure, stacks become a very unique principle and so it's fundamentals. The **Stack used, FIFO based, is created NULL. A Node, that stores data, is created and is added to the stack. 
 
 # Where?
 
